@@ -1,0 +1,85 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #e8f4ff 0%, #cde7ff 30%, #b2dbff 60%, #91c8f7 100%);
+}
+
+.Title {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+    width: 400px;
+    height: 100px;
+    margin: 40px auto 0;
+    padding: 20px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    background-color: #aaffed;
+    border-radius: 50px;
+    color: #333;
+    font-size: 2em;
+    font-weight: bold;
+    text-align: center;
+}
+
+.Title:hover {
+    background-color: #4bffea;
+    color: #a4ffd7;
+    cursor: pointer;
+}
+
+.Container-1 {
+    box-sizing: border-box;
+    width: 600px;
+    height: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    background-color: #aaffed;
+    border-radius: 50px;
+}
+
+.Container-1:hover {
+    background-color: #90f1dc;
+}
+
+.image1 {
+    margin-right: 20px; 
+    width: 20%;
+    height: auto;
+    border-radius: 50px;
+}
+
+.image1:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+.image {
+    margin-right: 20px; 
+    width: 20%;
+    height: auto;
+    border-radius: 50px;
+}
+
+.image:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+h1{
+    font-family: 'Lato', sans-serif;
+    font-size: 1.5em;
+    color: #333;
+    text-align: center;
+}
+
+h1:hover {
+    color: #5a83a8;
+}
